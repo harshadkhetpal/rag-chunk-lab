@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-chunk-lab"
+version = "0.1.0"
+description = "Measure how chunking strategy changes RAG retrieval quality. BM25 from scratch, golden-set eval, stdlib only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Harshad Khetpal", email = "khetpalharsh@gmail.com" }]
+keywords = ["rag", "chunking", "retrieval", "bm25", "evaluation", "llm"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+raglab = "raglab.evaluate:main"
+
+[project.urls]
+Homepage = "https://github.com/harshadkhetpal/rag-chunk-lab"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

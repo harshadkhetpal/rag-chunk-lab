@@ -1,0 +1,10 @@
+{"query": "how long do refunds take to process", "answer_span": "within 5 business days", "doc_id": "refund-policy"}
+{"query": "can I get money back for unused subscription days", "answer_span": "No partial refunds", "doc_id": "refund-policy"}
+{"query": "who approves enterprise refunds", "answer_span": "approval from the account manager", "doc_id": "refund-policy"}
+{"query": "minimum password length requirement", "answer_span": "at least 14 characters", "doc_id": "security-policy"}
+{"query": "how long does emergency break-glass access last", "answer_span": "expires after 4 hours", "doc_id": "security-policy"}
+{"query": "where can customer data be stored", "answer_span": "only be stored in the EU region", "doc_id": "security-policy"}
+{"query": "response time for priority 1 incident", "answer_span": "within 15 minutes", "doc_id": "support-handbook"}
+{"query": "when does a ticket get escalated to engineering", "answer_span": "affects more than 5 customers", "doc_id": "support-handbook"}
+{"query": "can support agents promise refund amounts", "answer_span": "never promise a refund amount", "doc_id": "support-handbook"}
+{"query": "how often are backup restores tested", "answer_span": "tested for restore every quarter", "doc_id": "security-policy"}
